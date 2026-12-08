@@ -1,0 +1,20 @@
+{
+  "name": "pysol_cards",
+  "package": "pysol_cards",
+  "version": "1.0.0",
+  "title": "مكتبة pysol_cards — مكتبة pysol_cards للغة APL للغة APL",
+  "description": "مكتبة pysol_cards للغة APL. كلمات عربية للغة APL تلف حزمة pysol_cards.",
+  "entry": "pysol_cards_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pysol_cards"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pysol_cards"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pysol_cards"
+}
