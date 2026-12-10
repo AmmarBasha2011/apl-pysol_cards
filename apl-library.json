@@ -3,7 +3,7 @@
  "package": "pysol_cards",
  "version": "1.0.0",
  "title": "مكتبة pysol_cards للغة APL",
- "description": "مكتبة pysol_cards للغة APL. كلمات عربية للغة APL تلف حزمة pysol_cards.",
+ "description": "توزيع أوراق لعبة السوليتير بأسماء عربية: التوليد والتحقق.",
  "entry": "pysol_cards_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
